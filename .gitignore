@@ -1,0 +1,8 @@
+# MCP configuration with real token
+.mcp.json
+
+# Claude settings with real token
+.claude/settings.json
+
+# OS files
+.DS_Store
